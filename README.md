@@ -1,2 +1,16 @@
 # notebooklm-experiments
-Exploring NotebookLM for learning and knowledge management.
+
+Experiments around NotebookLM
+for learning, knowledge management
+and study optimisation.
+
+## Topics
+
+- NotebookLM
+- AI
+- Learning
+- Knowledge Management
+
+## Status
+
+📚 Learning in public
